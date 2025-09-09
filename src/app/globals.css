@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #000000;
+  --foreground: #ffffff;
 }
 
 @theme inline {
@@ -20,7 +20,35 @@
 }
 
 body {
-  background: var(--background);
+  background-color: var(--background); /* solid color base */
+  background-image: 
+    linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), /* dark overlay */
+    url('/bg.svg'); /* your image */
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-attachment: fixed;
+  background-size: cover;
+
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+@keyframes gradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 200% 50%;
+  }
+}
+
+.animate-gradient {
+  background-size: 200% 100%; /* ensures smooth continuous motion */
+  animation: gradient 8s linear infinite;
+}
+
+#__next {
+  width: 100%;
+  max-width: 1200px;  /* your global max width */
+}
+
