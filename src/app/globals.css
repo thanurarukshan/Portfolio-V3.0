@@ -22,7 +22,7 @@
 body {
   background-color: var(--background); /* solid color base */
   background-image: 
-    linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), /* dark overlay */
+    linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.9)), /* dark overlay */
     url('/bg.svg'); /* your image */
   background-repeat: no-repeat;
   background-position: center center;
@@ -52,3 +52,8 @@ body {
   max-width: 1200px;  /* your global max width */
 }
 
+.app-container {
+  max-width: 1200px;
+  margin: 0 auto;   /* centers the content */
+  padding: 0 1rem;  /* optional: adds left/right spacing */
+}

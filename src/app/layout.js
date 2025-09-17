@@ -1,11 +1,11 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import { Montserrat } from 'next/font/google'
+import { Montserrat } from "next/font/google";
 
 const montserrat = Montserrat({
-  subsets: ['latin'],
-  weight: ['400', '500', '600', '700'], // Add the weights you need
-  variable: '--font-montserrat', // optional CSS variable
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"], // Add the weights you need
+  variable: "--font-montserrat",
 });
 
 const geistSans = Geist({
@@ -29,7 +29,8 @@ export default function RootLayout({ children }) {
       <body
         className={`${montserrat.className} ${geistSans.variable} ${geistMono.variable}`}
       >
-        {children}
+        {/* Global wrapper for max-width */}
+        <div className="app-container">{children}</div>
       </body>
     </html>
   );
